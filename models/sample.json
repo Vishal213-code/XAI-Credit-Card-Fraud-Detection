@@ -1,0 +1,11 @@
+{
+  "amount": 5.57,
+  "hour": 18.0,
+  "distance_from_home_km": 48.14,
+  "merchant_risk_score": 0.526,
+  "transactions_last_24h": 3.0,
+  "international": 1.0,
+  "device_change": 0.0,
+  "account_age_days": 1012.0,
+  "failed_attempts": 0.0
+}

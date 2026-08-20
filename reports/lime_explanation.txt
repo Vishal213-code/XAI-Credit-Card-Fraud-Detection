@@ -1,0 +1,1 @@
+device_change <= 0.00: -0.2155\nmerchant_risk_score > 0.75: 0.1767\ndistance_from_home_km > 31.71: 0.1303\ninternational <= 0.00: -0.1223\ntransactions_last_24h <= 1.00: -0.1111\nhour > 17.00: -0.0572\naccount_age_days > 908.00: -0.0281\nfailed_attempts <= 0.00: -0.0257\n

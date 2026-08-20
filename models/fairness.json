@@ -1,0 +1,18 @@
+{
+  "groups": {
+    "Group_A": {
+      "count": 248,
+      "selection_rate": 0.125,
+      "recall": 0.32,
+      "accuracy": 0.8024193548387096
+    },
+    "Group_B": {
+      "count": 252,
+      "selection_rate": 0.14682539682539683,
+      "recall": 0.37777777777777777,
+      "accuracy": 0.8095238095238095
+    }
+  },
+  "selection_rate_gap": 0.02182539682539683,
+  "recall_gap": 0.05777777777777776
+}
